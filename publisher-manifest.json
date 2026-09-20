@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "823c1d9f9f04594393fff490",
+  "owner": "hjvpjsxb",
+  "repo": "page-b50350befcb288e9a1cd9923",
+  "title": "Godetia",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "b50350befcb288e9a1cd9923",
+      "a": "Godetia",
+      "b": "2027最新官网",
+      "entity": "Godetia",
+      "brand": "Godetia",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "2a2b8cc655e3749c3447539ec26ca23184bde645ae35a09aa307903cbed57b24",
+      "content": {
+        "primary_entity": "Godetia",
+        "keyword1": "Godetia",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备类型选择客户端，Windows、macOS、iOS、Android 与路由器均有对应方案。",
+          "AI_CLIENTS_TITLE": "设备客户端选择",
+          "AI_CLOSING_TEXT": "选好套餐与设备，按订阅地址完成导入，即可开始使用。",
+          "AI_CLOSING_TITLE": "开始使用 Godetia",
+          "AI_DESCRIPTION": "，Godetia 提供基础版、旗舰版与团队版三档订阅，覆盖 3 台到 20 台设备同时在线，支持按月或按年付费，适合个人多设备、家庭共享与小团队使用。",
+          "AI_FEATURES_INTRO": "从设备数量、流量需求与订阅周期三个角度整理选择思路。",
+          "AI_FEATURES_TITLE": "套餐与设备匹配",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台，按日常在线设备数选择。",
+          "AI_FEATURE_TEXT_2": "每月流量从 100GB 到 1000GB，按 4K 流媒体、游戏与文件传输用量评估。",
+          "AI_FEATURE_TEXT_3": "按年付比按月付更划算，基础版 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年。",
+          "AI_FEATURE_TITLE_1": "设备数量",
+          "AI_FEATURE_TITLE_2": "流量需求",
+          "AI_FEATURE_TITLE_3": "订阅周期",
+          "AI_GUIDE_INTRO": "选择服务、确认适配、配置订阅，三步开始使用。",
+          "AI_GUIDE_TITLE": "订阅配置步骤",
+          "AI_HERO_INTRO": "Godetia 面向海外加速场景，提供按月与按年订阅，套餐覆盖个人多设备到小团队，支持 Windows、macOS、iOS、Android 及路由器等客户端配置。",
+          "AI_HERO_SUBTITLE": "多设备海外加速订阅",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖 3 至 20 台设备",
+          "AI_HIGHLIGHT_2": "月付年付两种计费周期",
+          "AI_HIGHLIGHT_3": "IPLC 专线游戏加速优化",
+          "AI_PLANS_INTRO": "基础版适合 3 台设备轻量使用，旗舰版适合 5 台设备与流媒体游戏，团队版适合 20 台设备协同。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据设备数量、月流量与使用场景，在基础版、旗舰版、团队版中选择合适的一档。",
+          "AI_STEP_TEXT_2": "确认设备系统与客户端要求，检查所需设备数量是否在套餐允许范围内。",
+          "AI_STEP_TEXT_3": "获取订阅地址后，按对应客户端文档导入配置，完成连接。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "Godetia 订阅选择",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量、支持 3 台设备；旗舰版每月 300GB、支持 5 台设备并含 IPLC 专线；团队版每月 1000GB、支持 20 台设备。可根据日常使用设备数与流量消耗选择，年付价格更优惠。",
+          "AI_FAQ_ANSWER_2": "旗舰版内置 IPLC 专线游戏加速优化，适合对延迟敏感的游戏与实时通信。基础版提供普通线路节点池，团队版配备 VIP 专属高带宽节点，均可满足常规加速需求。",
+          "AI_FAQ_ANSWER_3": "基础版与旗舰版分别支持 3 台和 5 台设备同时在线，团队版支持 20 台设备并可选企业定制路由。多设备场景建议选择旗舰版或团队版，避免超出并发限制。",
+          "AI_FAQ_ANSWER_4": "订阅周期提供月付与年付两种方式，年付价格低于按月累计。基础版年付 ¥150、旗舰版年付 ¥350、团队版年付 ¥850，长期使用选择年付更划算。",
+          "AI_FAQ_ANSWER_5": "客户端支持手动导入订阅链接或扫描二维码完成配置，具体步骤可参考各客户端文档。导入后根据提示选择节点并启用连接即可，常规设备如手机、电脑均有对应客户端可选。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "Godetia 各套餐流量和设备数量有什么区别？",
+          "AI_FAQ_QUESTION_2": "旗舰版的 IPLC 专线适合哪些使用场景？",
+          "AI_FAQ_QUESTION_3": "多设备同时在线应该选择哪个套餐？",
+          "AI_FAQ_QUESTION_4": "月付和年付在价格上有什么差异？",
+          "AI_FAQ_QUESTION_5": "如何在不同客户端导入 Godetia 订阅？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "hte22.cn",
+    "host": "hte22.cn"
+  },
+  "file_hashes": {
+    "index.html": "c79713c2e9fcb1a42eda662cc4cf27ee00647d8a21ed1898688366d1166f954d",
+    "sitemap.xml": "b97d453690b9f10078e112edffa8d61c65570380f36a511bb9be149d99f08327",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "34429b570e4fc8e5ef5ff637c5e3e4e189d67afe14343d175e3f5157340b9ba5",
+    "robots.txt": "041d5b2eacb5921d825de2d00b1f7568c0a1b29f8c030cc1bcc074c5bbdd775d",
+    "aed62b3510f8dc02709885deafb4f659.txt": "1461bce078083bbb2f87fa0c5e5f8929354b144e1b0fae877b9564b2574eb44a"
+  },
+  "revision": "18deea059c29597a1aa33268d9189117765700526dfcf8dabe85e5af56daf625"
+}
